@@ -1,0 +1,7 @@
+PRESENT: Aarav
+ABSENT: Riya
+PRESENT: Karan
+LATE: Meera
+ABSENT: Rahul
+PRESENT: Ananya
+LATE: Arjun
